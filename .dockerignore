@@ -1,0 +1,49 @@
+# Docker build optimization - exclude unnecessary files
+
+# Git
+.git
+.gitignore
+
+# Documentation
+README.md
+CLAUDE.md
+*.md
+
+# Development files
+.env
+.env.local
+.env.example
+
+# Build artifacts
+bin/
+tmp/
+build-errors.log
+test-errors.log
+
+# Test coverage
+coverage.out
+coverage.html
+
+# Hot reload config (included selectively)
+.air-test.toml
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker files (avoid recursion)
+Dockerfile.dev
+docker-compose.yml
+docker-compose.*.yml
+
+# Development tools (not needed in container)
+Makefile
+
+# Specifications (not needed in runtime)
+.kiro/
